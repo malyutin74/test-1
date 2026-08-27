@@ -1,0 +1,21 @@
+```
+# Build artifacts
+build/
+dist/
+*.spec
+
+# Python compiled files
+*.pyc
+__pycache__/
+localpycs/
+
+# Analysis and package files
+*.toc
+*.pkg
+*.pyz
+*.txt
+*.html
+
+# Executables
+TicTacToe
+```
